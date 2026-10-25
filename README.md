@@ -13,68 +13,64 @@
 
 ## About Me
 
-I'm a developer interested in software development, artificial intelligence, and exploring how technology can be used to solve problems effectively.
+I'm a developer interested in software development, artificial intelligence, and the creative possibilities of technology.
 
-I enjoy experimenting with tools, refining ideas, and turning concepts into practical solutions. My approach combines technical exploration, structured problem-solving, and continuous learning.
+I enjoy exploring ideas, experimenting with tools, and turning concepts into practical solutions. My approach combines structured problem solving, continuous learning, and thoughtful use of AI to improve the way I work.
 
-- Exploring software development and AI-assisted workflows.
-- Interested in prompt engineering and effective human–AI collaboration.
-- Learning to build practical applications and improve development efficiency.
-- Exploring games, game mechanics, and interactive digital experiences.
-- Focused on learning by building, testing, and iterating.
+My interests span software engineering, prompt engineering, machine learning, and gaming. I'm particularly interested in how human reasoning and AI capabilities can work together to create better solutions.
 
 ## Areas of Interest
 
-**Artificial Intelligence & Prompt Engineering**
+### Artificial Intelligence & Prompt Engineering
 
-Designing clear, structured, and context-aware prompts to get more useful AI outputs. Exploring prompt iteration, task decomposition, context management, and output evaluation to make AI assistance more reliable and effective.
+Exploring how well structured prompts, relevant context, and iterative refinement can improve AI outputs. Interested in prompt design, task decomposition, context management, and techniques for obtaining more accurate and useful responses.
 
-**AI-Assisted Development**
+### AI Assisted Development
 
-Using AI as a development partner for brainstorming, code generation, debugging, documentation, refactoring, and exploring technical solutions—with an emphasis on understanding and validating the results.
+Using AI to support coding, debugging, documentation, refactoring, brainstorming, and technical problem solving. The goal is to improve development efficiency while maintaining an understanding of the code, validating generated solutions, and making informed technical decisions.
 
-**Software Development**
+### Software Development
 
-Building web applications, exploring development tools, and improving code quality, maintainability, and problem-solving workflows.
+Building web applications and exploring development tools, application architecture, maintainable code, and practical approaches to solving real world problems.
 
-**Machine Learning & Computer Vision**
+### Machine Learning & Computer Vision
 
-Exploring image classification, model development, dataset preparation, and practical applications of machine learning.
+Exploring image classification, dataset preparation, model training, and computer vision applications, with an interest in turning machine learning concepts into useful software.
 
-**Gaming & Interactive Systems**
+### Gaming & Interactive Systems
 
-Interested in games, game design, interactive experiences, mechanics, and the systems that make games engaging.
+Interested in video games, game mechanics, interactive experiences, and the design decisions that make digital environments engaging.
 
 ## AI Workflow & Values
 
-I see AI as more than a tool for generating answers. Used effectively, it can support a more thoughtful and efficient problem-solving process.
+I see AI as more than a tool for generating answers. When used thoughtfully, it can become a partner in exploration, development, and problem solving.
 
-| Focus | Value |
-|---|---|
-| Prompt Engineering | Communicating goals, constraints, and context precisely. |
-| Context Design | Providing relevant information so AI can produce more useful results. |
-| Iterative Refinement | Improving prompts and solutions through feedback and experimentation. |
-| AI-Assisted Coding | Accelerating implementation while maintaining code readability and control. |
-| Critical Evaluation | Checking AI-generated answers, code, and assumptions rather than accepting them blindly. |
-| Workflow Optimization | Using AI to reduce repetitive work and focus more on meaningful problems. |
+| Principle | Approach |
+|:--|:--|
+| Prompt Engineering | Define clear goals, constraints, and expected outputs. |
+| Context Design | Provide relevant information to improve response quality. |
+| Iterative Refinement | Test, evaluate, and improve prompts through feedback. |
+| AI Assisted Coding | Use AI to accelerate implementation while understanding the underlying code. |
+| Critical Thinking | Verify generated information, question assumptions, and evaluate alternatives. |
+| Workflow Optimization | Reduce repetitive tasks and focus on meaningful problem solving. |
 
-My goal is to develop a workflow where **human judgment, clear instructions, and AI capabilities work together** to produce better results.
+My goal is to use AI intentionally, combining effective prompting, critical thinking, and technical understanding to produce reliable and meaningful results.
 
 ## Tech Stack & Tools
 
-### Languages
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php" alt="Programming languages"/>
 </p>
 
-### Frameworks, Databases & Tools
+**Frameworks, Databases & Development Tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,vite,laravel,supabase,git,github,vscode,windows" alt="Development tools"/>
 </p>
 
-*This list is a working overview. It can be adjusted to reflect the technologies I actively use and my current proficiency.*
+*Technologies shown here represent areas of exploration and development. The selection can be refined to reflect current experience and proficiency.*
 
 ## GitHub Analytics
 
@@ -95,11 +91,9 @@ My goal is to develop a workflow where **human judgment, clear instructions, and
 
 ## Current Focus
 
-- Improving prompt engineering and context design techniques.
-- Exploring practical AI-assisted development workflows.
-- Building and refining software applications.
-- Learning more about machine learning and computer vision.
-- Improving code quality, technical reasoning, and documentation.
+My current focus is improving prompt engineering techniques, exploring AI assisted development workflows, building practical software applications, and deepening my understanding of machine learning and computer vision.
+
+I also value clean code, clear documentation, experimentation, and continuous improvement as part of the development process.
 
 ## Connect
 
