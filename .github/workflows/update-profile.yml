@@ -1,0 +1,56 @@
+name: Update Profile Animations
+
+on:
+  schedule:
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update Terminal SVGs
+        run: |
+          mkdir -p assets
+          if curl -fsSL "https://github-stats-terminal-style-five.vercel.app/api/stats?username=${{ github.repository_owner }}&theme=tokyonight&headerStyle=mac&commands=whoami,languages,uptime" -o assets/terminal-dark.svg.tmp && grep -q "<svg" assets/terminal-dark.svg.tmp; then
+            mv assets/terminal-dark.svg.tmp assets/terminal-dark.svg
+          else
+            rm -f assets/terminal-dark.svg.tmp
+          fi
+          if curl -fsSL "https://github-stats-terminal-style-five.vercel.app/api/stats?username=${{ github.repository_owner }}&theme=github&headerStyle=mac&commands=whoami,languages,uptime" -o assets/terminal-light.svg.tmp && grep -q "<svg" assets/terminal-light.svg.tmp; then
+            mv assets/terminal-light.svg.tmp assets/terminal-light.svg
+          else
+            rm -f assets/terminal-light.svg.tmp
+          fi
+
+      - name: Generate Pixel Bonsai
+        uses: egorthinks/git-bonsai@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          output-dir: output
+          commit: "false"
+          season: auto
+
+      - name: Generate 3D Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit & Push Updated Assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets output profile-3d-contrib
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update profile animations [skip ci]" && git push)
