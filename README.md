@@ -1,112 +1,42 @@
-<div align="center">
+<h2 align="center">Hatta Boehtiawan Saputra</h2>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Hello,%20I'm%20Owlkaj&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20%7C%20AI%20Explorer%20%7C%20Problem%20Solver&descAlignY=58&descSize=16" />
+<p align="center">
+  <em>Informatics student at Universitas Bengkulu · Backend, Web &amp; Applied AI</em>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+with+Purpose;Prompting+with+Precision;Exploring+AI-Assisted+Development;Learning+Through+Experimentation" alt="Typing SVG" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Owlkaj-181717?style=flat-square&logo=github)](https://github.com/Owlkaj)
-[![Focus](https://img.shields.io/badge/Focus-Software%20%26%20AI-2563EB?style=flat-square)](https://github.com/Owlkaj)
-
-</div>
+<p align="center">
+  <img src="./output/bonsai-growth.gif" width="384" alt="Procedural pixel-art bonsai grown from GitHub history" />
+</p>
+<p align="center">
+  <sub>A pixel-art bonsai grown procedurally from my GitHub commit history via <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a></sub>
+</p>
 
 ---
 
-## About Me
+### About
 
-I'm a developer interested in software development, artificial intelligence, and the creative possibilities of technology.
+```yaml
+name:      Hatta Boehtiawan Saputra
+handle:    Owlkaj
+location:  Bengkulu, Indonesia
+study:     Informatics, Universitas Bengkulu
+building:  web backends, computer vision pipelines, and IoT systems
+interests: software architecture, applied AI, and game mechanics
+email:     hattaspeed618@gmail.com
+```
 
-I enjoy exploring ideas, experimenting with tools, and turning concepts into practical solutions. My approach combines structured problem solving, continuous learning, and thoughtful use of AI to improve the way I work.
+### Featured Projects
 
-My interests span software engineering, prompt engineering, machine learning, and gaming. I'm particularly interested in how human reasoning and AI capabilities can work together to create better solutions.
+| Project | What It Does | Stack |
+| :--- | :--- | :--- |
+| **[DreamPsi](https://github.com/Owlkaj/DreamAiPsi)** | Psychological reflection PWA with deterministic 3-tier C-SSRS safety gating and local `AES-256-GCM` encryption. | `Next.js 16` `FastAPI` `SQLite` |
+| **[TomatCare](https://github.com/Owlkaj/CapstoneProject_Kelompok6B_PCD)** | Tomato leaf disease classification reaching **97.45%** lab accuracy and **93.01%** field accuracy. | `PyTorch` `FastAPI` `Laravel 12` |
+| **[IoT Flood Early Warning](https://github.com/Owlkaj/Sistem-Peringatan-Dini-Banjir-Pemantauan-Laju-Kenaikan-Air_Matkul_IOT)** | Real-time water-level and rate-of-rise telemetry with SQLite WAL store-and-forward and MQTT mTLS. | `FastAPI` `InfluxDB v2` `Docker` |
+| **[SuratAnonim](https://github.com/Owlkaj/Surat_anonim)** | Consent-first anonymous letter platform with SHA-256 hashed CSPRNG tokens and 50 PHPUnit tests. | `PHP 8.2` `Laravel 12` `PostgreSQL` |
+| **[FocusHero](https://github.com/Owlkaj/FocusHero)** | RPG-inspired habit tracker with XP progression, daily quests, badges, and leaderboard. | `Node.js` `Express.js` `MySQL` |
 
-## Areas of Interest
+### Tech Stack
 
-### Artificial Intelligence & Prompt Engineering
-
-Exploring how well structured prompts, relevant context, and iterative refinement can improve AI outputs. Interested in prompt design, task decomposition, context management, and techniques for obtaining more accurate and useful responses.
-
-### AI Assisted Development
-
-Using AI to support coding, debugging, documentation, refactoring, brainstorming, and technical problem solving. The goal is to improve development efficiency while maintaining an understanding of the code, validating generated solutions, and making informed technical decisions.
-
-### Software Development
-
-Building web applications and exploring development tools, application architecture, maintainable code, and practical approaches to solving real world problems.
-
-### Machine Learning & Computer Vision
-
-Exploring image classification, dataset preparation, model training, and computer vision applications, with an interest in turning machine learning concepts into useful software.
-
-### Gaming & Interactive Systems
-
-Interested in video games, game mechanics, interactive experiences, and the design decisions that make digital environments engaging.
-
-## AI Workflow & Values
-
-I see AI as more than a tool for generating answers. When used thoughtfully, it can become a partner in exploration, development, and problem solving.
-
-| Principle | Approach |
-|:--|:--|
-| Prompt Engineering | Define clear goals, constraints, and expected outputs. |
-| Context Design | Provide relevant information to improve response quality. |
-| Iterative Refinement | Test, evaluate, and improve prompts through feedback. |
-| AI Assisted Coding | Use AI to accelerate implementation while understanding the underlying code. |
-| Critical Thinking | Verify generated information, question assumptions, and evaluate alternatives. |
-| Workflow Optimization | Reduce repetitive tasks and focus on meaningful problem solving. |
-
-My goal is to use AI intentionally, combining effective prompting, critical thinking, and technical understanding to produce reliable and meaningful results.
-
-## Tech Stack & Tools
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php" alt="Programming languages"/>
-</p>
-
-**Frameworks, Databases & Development Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,laravel,supabase,git,github,vscode,windows" alt="Development tools"/>
-</p>
-
-*Technologies shown here represent areas of exploration and development. The selection can be refined to reflect current experience and proficiency.*
-
-## GitHub Analytics
-
-<div align="center">
-
-<a href="https://github.com/Owlkaj">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Owlkaj&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/Owlkaj">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Owlkaj&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most Used Languages"/>
-</a>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Owlkaj&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
-
-## Current Focus
-
-My current focus is improving prompt engineering techniques, exploring AI assisted development workflows, building practical software applications, and deepening my understanding of machine learning and computer vision.
-
-I also value clean code, clear documentation, experimentation, and continuous improvement as part of the development process.
-
-## Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Owlkaj-181717?style=for-the-badge&logo=github)](https://github.com/Owlkaj)
-
-</div>
-
-<div align="center">
-
-*Build with intention. Prompt with precision. Learn continuously.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:0F172A&height=85&section=footer" alt="Footer"/>
-
-</div>
+- **Languages:** Python, PHP, TypeScript, JavaScript, SQL
+- **Frameworks:** FastAPI, Laravel 12, Next.js 16, React 19, Express.js, Tailwind CSS
+- **Databases & Infra:** PostgreSQL, MySQL, InfluxDB v2, SQLite, Docker, Nginx, Git
