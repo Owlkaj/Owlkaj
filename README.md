@@ -67,8 +67,8 @@ In day-to-day development, I also integrate **AI-assisted workflows** for protot
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,php,ts,js,fastapi,laravel,nextjs,react,express,tailwind,postgres,mysql,sqlite,pytorch,opencv,docker,nginx,git&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,php,ts,js,fastapi,laravel,nextjs,react,express,tailwind,postgres,mysql,sqlite,pytorch,opencv,docker,nginx,git&perline=9&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cphp%2Cts%2Cjs%2Cfastapi%2Claravel%2Cnextjs%2Creact%2Cexpress%2Ctailwind%2Cpostgres%2Cmysql%2Csqlite%2Cpytorch%2Copencv%2Cdocker%2Cnginx%2Cgit&perline=9&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cphp%2Cts%2Cjs%2Cfastapi%2Claravel%2Cnextjs%2Creact%2Cexpress%2Ctailwind%2Cpostgres%2Cmysql%2Csqlite%2Cpytorch%2Copencv%2Cdocker%2Cnginx%2Cgit&perline=9&theme=light" />
     <img src="https://skillicons.dev/icons?i=python,php,ts,js,fastapi,laravel,nextjs,react,express,tailwind,postgres,mysql,sqlite,pytorch,opencv,docker,nginx,git&perline=9&theme=dark" alt="Tech Stack Icons" />
   </picture>
 </div>
